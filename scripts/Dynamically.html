@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function LoadClick(){
+            var pic = document.createrElement("img");
+            pic.src = "public/images/fashtion-1.jpeg";
+            pic.width="200";
+            pic.height="300";
+            document.guerySelector("figure").appenChild(pic);
+        }
+    </script>
+</head>
+<body>
+    <button onclic="LoadClick()">Load Image</button>
+    <br><br>
+    <figure>
+        
+    </figure>
+</body>
+</html>

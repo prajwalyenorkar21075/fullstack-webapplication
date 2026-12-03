@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link red="stylessheet" href=".../node_modules/bootstrap-icons/font/bootstrap-icons.ccs">
+    <style>
+        .rating{
+            display: grid;
+            grid-template-columns: 2fr 10fr;
+        }
+        .rate{
+            font-size: 50px;
+        }
+        ul{
+            list-style: none;
+            font-size: 20px;
+        }
+        li{
+            margin-bottom: 20px;
+        }
+        meter{
+            widht:250px;
+            height: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="rating">
+        <div>
+            <span class="rate1">4.6<span class="bi bi-star-fill"></span>
+            <div>5000 ratings & 1000reviews</div>
+        </div>
+        <div>
+            <ul>
+                <li>
+                    <span>5<span class="bi bi-star-fill"></span></span>
+                    <meter min="1"max="5" value="5"> </meter>
+                </li>
+                <li>
+                    <span>4<span class="bi bi-star-fill"></span></span>
+                    <meter min="1"max="5" value="5"> </meter>
+                </li>
+                <li>
+                    <span>3<spaa class="bi bi-star-fill"></spaa></span>
+                    <meter min="1" max="100" low="40" high="80" value="100"></meter>
+                    <sapn>30</sapn>
+                </li>
+                <li>
+                    <span>1<spaa class="bi bi-star-fill"></spaa></span>
+                    <meter min="1" max="100" low="60" high="80" value="100"></meter>
+                    <sapn>3</sapn>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+    
+</body>
+</html>

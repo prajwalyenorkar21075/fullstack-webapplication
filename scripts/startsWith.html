@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function VerifyCard(){
+            var card = document.getElementById("txtCard").value;
+            var pic = document.getElementById("pic");
+            if(card.startWith("4455")){
+                pic.src="../public/images/visa.png";
+            }else{
+                pic.src="../public/images/master.png"
+            }
+        }
+        function VarifySkpe(){
+            var skype = document.getElementById("txtskpy").value;
+            var skypeError = document.getElementById("skypeError");
+            if(skupe.endsWith("outlook.com"))
+            {
+                skypeError.innerHTML = "";
+            }else{
+                skypeError.innerHTML = "Invalid skype Id".fontcolor('red');
+            }
+        }
+    </script>
+</head>
+<body>
+    <h3>Verify Payment</h3>
+    <dl class="w-25">
+        <dt>Card Number</dt>
+        <dd class="input-group">
+            <input onblur="VarifyCard()" type="text" maxlenght="16" id="txtCard" class="form-control"><img width="90" id="pic" clas="input-group-text">
+        </dd> 
+        <dt>Your SkypeId</dt>
+        <dd><input type="text" onblur="VarifySkpe()txt"" id="txtSkype" class="form-control"></dd>
+        <dd id="skpeError"></dd>
+    </dl>
+    
+</body>
+</html>

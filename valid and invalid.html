@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .mobile:valid+div{
+            dispaly:none;
+        }
+        mobile:invalid+div{
+            display: block;
+            color: red;
+        }
+        .userName:valid+div{
+            display: none;
+        }
+        .userName:invalid+div{
+            display: block;
+            color:red;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <d1>
+            <dt>User Name</dt>
+            <dd>
+                <input type="text" name="UserName" class="UserName" required>
+                <div>User Name required</div>
+            </dd>
+            <dt>Your Mobile</dt>
+            <dd>
+                <input ttype="text " class="mobile" placeholder="eg:+(1)(425) 555-0100" pattern="\+\(1\)\(\d{3}\)\s\d{3}-\d{4}" name="str">
+                <div>Invalid Mobile : US Mobile Format +(1)(425) 555-0100</div>
+            </dd>
+        </d1>
+    </form>
+</body>
+</html>

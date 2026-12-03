@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style type="text/css">
+        #UserName+div{
+            display: none;
+        }
+        #UserName:focus-div{
+            display: block;
+            color: red
+        }
+        #Password:fucus+div{
+            dislay: block;
+            color: red;
+        }
+        #UserName:red-only{
+            cursor: not-allowed
+        }
+        button:disabled{
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <dl>
+        <dd>
+            <input type="text" id="UserName" value="John" readonly>
+            <div>User Name Required</div>
+        </dd>
+        <dt>Password</dt>
+        <dd>
+            <input type="Password" id="Password">
+            <div>Password 4 to 15 chars atleast one uppercase letter</div>
+        </dd>
+    </dl>
+    <button disabled>Register</button>
+</body>
+</html>

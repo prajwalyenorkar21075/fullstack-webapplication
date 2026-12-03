@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script>
+    function SubmitClick(){
+       var age = document.getElementById("Age").value;
+       var error = document.getElementById("Error");
+       var regExp = /\d{2}/;
+       if(age.match(regExp)){
+          document.write("Your Age : " + age);
+       } else {
+          error.innerHTML = "Age must be a 2 digit number";
+       }
+    }
+  </script>
+</head>
+<body>
+   <dl>
+    <dt>Your Age</dt>
+    <dd><input type="text" id="Age"></dd>
+    <dd id="Error"></dd>
+   </dl>
+   <button onclick="SubmitClick()">Submit</button>
+</body>
+</html>

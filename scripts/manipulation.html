@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function VerifyName(){
+            var userName = document.getElementById("txtName").value;
+            var userError = document.getElementById("UserError");
+            if(username.length<4>){
+                userError.innerHTML ="Name too short min 4 chars required".fontcolor('red');
+
+            }else{
+                userError.innerHTML = "";
+            }
+        }
+        function VerifyChar{}
+            var username = document.getElementById("txtName").value;
+            var userError = document.getElementById("userError");
+            if(username.charAt(0)=="a"){
+                userError.innerHTML = "";
+            }else{
+                UserError.innerHTML = "Name musr start with'a' character".fontcolor('red');
+            }
+    </script>
+</head>
+<body>
+    <dl>
+        <dt>User Name</dt>
+        <dd><input type="text" id="txtName" onblur="VerifyChar()" onkeyup="Verifyname"></dd>
+        <dd id="userError"></dd>
+    </dl>
+    
+</body>
+</html>

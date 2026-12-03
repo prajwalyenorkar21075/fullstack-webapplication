@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script type="text/javascript">
+        function DeleteClick(){
+            flag=confirm("record will be deleted\nAre you sure?");
+            if(flag==true){
+                document.write("<font size='5' color='red'><b>Record Deleted</b></font><br><a href='output.html'>back</a>");
+            }else{
+                alert("Canceled")
+            }
+        }
+
+    </script>
+</head>
+<body>
+    <button onclick="DeleteClick()"Delete></button>
+</body>
+</html>

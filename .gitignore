@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Environment variables & secrets
+.env
+.env.*
+
+# Logs & OS junk
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Personal / sensitive PII documents (kept locally, excluded from Git)
+public/docs/Prajwal's Resume.pdf
+public/images/prajwal.pdf

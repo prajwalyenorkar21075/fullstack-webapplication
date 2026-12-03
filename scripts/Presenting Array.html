@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var categories = ["All","Electronics","Footwear","Fashion"];
+        function LoadClick(){
+            var li = document.createElement("li");
+            li.innerHTML = category;
+            document,querySelector("ol").appendChid(li);
+
+            var option = document,createElement("option");
+            option.text = category;
+            option.value = category;
+            document.querySelector("select").appendChild(option);
+
+            var ul li = document.createElement("li");
+            var label = document.createElement("label");
+            var input = document.createElement("input");
+            input.value = category;
+            label.innerHTML = category;
+
+            ul_li.appendChid(input);
+            ul_li.appendChid(label);
+            document.querySelector("ul").appendChild(ul_li);
+
+            var tr = document.createElement("tr");
+            var td = document.createElement("td");
+            td.innerHTML = category;
+            document.querySelector("tbody").appendchild(ul_li);
+
+            var tr = document,createElement("tr");
+            var td = document.createElement("td");
+            td.innerHTML = category;
+            tr.appendChild(td);
+            document.querySelector("tbody"),appendChid(tr);
+
+        }
+    </script>
+    <style>
+        ul{
+            list-style: none;
+        }
+    </style>
+</head>
+<body>
+    <button onclick="LoadClick()">Load Date</button>
+    <ol></ol>
+    <select></select>
+    <ul></ul>
+    <table border="1" width="200">
+        <thead>
+            <tr>
+                <th>categories</th>
+            </tr>
+        </thead>
+    </table>
+    
+</body>
+</html>
